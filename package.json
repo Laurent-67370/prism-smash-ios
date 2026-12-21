@@ -1,6 +1,6 @@
 {
   "name": "prism-smash-ios",
-  "version": "1.31.0",
+  "version": "1.33.0",
   "private": true,
   "description": "Prism Smash pour iPhone et iPad : la version web embarquée dans une app iOS avec Capacitor.",
   "scripts": {
