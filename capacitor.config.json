@@ -1,0 +1,11 @@
+{
+  "appId": "io.github.laurent67370.prismsmash",
+  "appName": "Prism Smash",
+  "webDir": "www",
+  "backgroundColor": "#030611",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "backgroundColor": "#030611"
+  }
+}

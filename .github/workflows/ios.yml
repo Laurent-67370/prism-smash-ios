@@ -1,0 +1,52 @@
+name: iOS (IPA non signé)
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ipa:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Dépendances
+        run: npm ci
+
+      - name: Synchroniser le web dans le projet iOS
+        run: npx cap sync ios
+
+      - name: Compiler (sans signature)
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }} build
+
+      - name: Fabriquer l'IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/App.app Payload/
+          zip -qry prism-smash-ios.ipa Payload
+          ls -l prism-smash-ios.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prism-smash-ios
+          path: prism-smash-ios.ipa
+
+      - name: Joindre l'IPA à la release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${GITHUB_REF_NAME}" prism-smash-ios.ipa --clobber
