@@ -12,6 +12,17 @@ Phase de test, sans compte Apple Developer : GitHub compile un **IPA non signé*
 **LiveContainer** (ou SideStore / AltStore, qui le signent avec leur propre compte Apple).
 La publication sur l'App Store demandera ensuite un compte Apple Developer (99 € par an), la signature et TestFlight.
 
+Version actuelle : **1.33.0**, alignée sur la version web. Les retours du test sur iPad se font dans
+l'issue [#2 « iPad test (LiveContainer) »](https://github.com/Laurent-67370/prism-smash-ios/issues/2).
+
+## Versions
+
+| Version | Contenu |
+|---|---|
+| 1.33.0 | Six mondes à thème : tous les dix tableaux, un nouveau paysage (grottes, abysses, désert, ville néon, volcan, nébuleuse) et une nouvelle musique, avec un fondu sans coupure entre deux mondes. |
+| 1.31.0 | Pilotage plus confortable : on glisse le doigt dans la zone du bas, il ne cache plus le vaisseau. |
+| 1.30.0 | Première version iOS : la version web embarquée avec Capacitor, jouable hors ligne (Défi de Noël, raquettes, ambiance de Noël). |
+
 ## Récupérer l'IPA
 
 - **Dernière compilation :** onglet *Actions* → dernière exécution réussie de « iOS (IPA non signé) » → artefact `prism-smash-ios` (un ZIP qui contient l'IPA).
@@ -29,10 +40,12 @@ Le jeu lui-même se modifie dans le dépôt web. Pour embarquer sa dernière ver
 
 ```sh
 npm ci
-bash scripts/sync-web.sh        # ou : bash scripts/sync-web.sh v1.30.0
+bash scripts/sync-web.sh        # ou un commit précis du dépôt web : bash scripts/sync-web.sh 0c98647
 ```
 
 Le script copie `index.html` et les icônes dans `www/`, reprend le numéro de version du jeu, puis lance `npx cap sync ios`.
+Pensez aussi à mettre le même numéro dans `package.json`, puis à créer une release `vX.Y.Z` (en *pre-release* pendant
+la phase de test) pour joindre l'IPA.
 
 ## Contenu
 
