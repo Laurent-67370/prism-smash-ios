@@ -12,13 +12,14 @@ Phase de test, sans compte Apple Developer : GitHub compile un **IPA non signé*
 **LiveContainer** (ou SideStore / AltStore, qui le signent avec leur propre compte Apple).
 La publication sur l'App Store demandera ensuite un compte Apple Developer (99 € par an), la signature et TestFlight.
 
-Version actuelle : **1.33.0**, alignée sur la version web. Les retours du test sur iPad se font dans
+Version actuelle : **1.33.1**, alignée sur la version web. Les retours du test sur iPad se font dans
 l'issue [#2 « iPad test (LiveContainer) »](https://github.com/Laurent-67370/prism-smash-ios/issues/2).
 
 ## Versions
 
 | Version | Contenu |
 |---|---|
+| 1.33.1 | Effets sonores rétablis : ils sont débloqués au relâchement du doigt, comme l'exige iOS (seule la musique jouait). |
 | 1.33.0 | Six mondes à thème : tous les dix tableaux, un nouveau paysage (grottes, abysses, désert, ville néon, volcan, nébuleuse) et une nouvelle musique, avec un fondu sans coupure entre deux mondes. |
 | 1.31.0 | Pilotage plus confortable : on glisse le doigt dans la zone du bas, il ne cache plus le vaisseau. |
 | 1.30.0 | Première version iOS : la version web embarquée avec Capacitor, jouable hors ligne (Défi de Noël, raquettes, ambiance de Noël). |
