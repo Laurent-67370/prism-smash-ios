@@ -29,6 +29,22 @@ l'issue [#2 « iPad test (LiveContainer) »](https://github.com/Laurent-67370/pr
 - **Dernière compilation :** onglet *Actions* → dernière exécution réussie de « iOS (IPA non signé) » → artefact `prism-smash-ios` (un ZIP qui contient l'IPA).
 - **Version publiée :** onglet *Releases* → `prism-smash-ios.ipa`, joint automatiquement quand une release `vX.Y.Z` est créée.
 
+## Installer avec SideStore ou AltStore (mises à jour automatiques)
+
+Ajouter cette source dans SideStore ou AltStore (onglet *Sources* → **+**), puis installer Prism Smash depuis la source :
+
+```
+https://raw.githubusercontent.com/Laurent-67370/prism-smash-ios/main/source/apps.json
+```
+
+Chaque nouvelle release apparaît ensuite comme une mise à jour dans l'app. Avec un compte Apple gratuit,
+l'app doit être re-signée tous les 7 jours (SideStore et AltStore le font automatiquement) et 3 apps au plus
+peuvent être installées ainsi.
+
+Le fichier `source/apps.json` est régénéré par `scripts/update-source.py` à chaque release (étape de
+`.github/workflows/ios.yml`), à partir des releases qui ont un IPA. La description de chaque version vient de
+`source/release-notes.json` : ajouter la ligne de la nouvelle version avant de créer la release.
+
 ## Installer avec LiveContainer
 
 1. Télécharger `prism-smash-ios.ipa` sur l'iPhone ou l'iPad.

@@ -1,0 +1,64 @@
+{
+  "name": "Prism Smash",
+  "identifier": "io.github.laurent67370.prismsmash.source",
+  "subtitle": "Retro brick breaker",
+  "description": "Test builds of Prism Smash for iPhone and iPad (unsigned IPA, signed by SideStore or AltStore with your own Apple ID).",
+  "iconURL": "https://raw.githubusercontent.com/Laurent-67370/prism-smash-ios/main/source/icon.png",
+  "website": "https://github.com/Laurent-67370/prism-smash-ios",
+  "tintColor": "#2BB7D6",
+  "apps": [
+    {
+      "name": "Prism Smash",
+      "bundleIdentifier": "io.github.laurent67370.prismsmash",
+      "developerName": "Laurent-67370",
+      "subtitle": "Retro brick breaker: 60 levels, 6 worlds, bosses",
+      "localizedDescription": "A retro brick breaker in the spirit of the Amiga classics: 60 levels across six themed worlds, each with its own landscape and music, bosses, bonuses, worms and 3D shapes to smash. Four modes (Classic, Time Attack, Survival, Daily Challenge), a level editor, 14 achievements and six paddles to unlock. Free, no ads, no account, plays offline. English and French.",
+      "iconURL": "https://raw.githubusercontent.com/Laurent-67370/prism-smash-ios/main/source/icon.png",
+      "tintColor": "#2BB7D6",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.33.1",
+          "buildVersion": "13",
+          "date": "2026-12-22T13:10:38Z",
+          "localizedDescription": "Sound effects fixed on iPhone and iPad: they now start when you lift your finger, as iOS requires (only the music was playing before).",
+          "downloadURL": "https://github.com/Laurent-67370/prism-smash-ios/releases/download/v1.33.1/prism-smash-ios.ipa",
+          "size": 906853,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.33.0",
+          "buildVersion": "10",
+          "date": "2026-12-21T22:52:21Z",
+          "localizedDescription": "Six themed worlds: every ten levels, a new landscape (crystal caves, the deep, desert dusk, neon city, volcano, nebula) and new music, with a smooth fade between worlds.",
+          "downloadURL": "https://github.com/Laurent-67370/prism-smash-ios/releases/download/v1.33.0/prism-smash-ios.ipa",
+          "size": 906527,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.31.0",
+          "buildVersion": "5",
+          "date": "2026-12-21T14:55:54Z",
+          "localizedDescription": "Easier steering: swipe in the panel at the bottom of the screen, so your finger no longer hides the ship.",
+          "downloadURL": "https://github.com/Laurent-67370/prism-smash-ios/releases/download/v1.31.0/prism-smash-ios.ipa",
+          "size": 856828,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.30.0",
+          "buildVersion": "2",
+          "date": "2026-12-21T07:58:15Z",
+          "localizedDescription": "First iOS test build: the full game, playable offline (Christmas Challenge, paddles, Christmas mood).",
+          "downloadURL": "https://github.com/Laurent-67370/prism-smash-ios/releases/download/v1.30.0/prism-smash-ios.ipa",
+          "size": 856010,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
